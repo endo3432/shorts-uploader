@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shorts uploader: signed in</title>
+<style>body{margin:0;font:17px/1.6 system-ui,sans-serif;background:#16191c;color:#eef0f2;display:grid;place-items:center;min-height:100vh;text-align:center;padding:20px}h1{font-size:32px;margin:0 0 8px}</style>
+</head><body><div><h1 id="t">Shorts uploader is connected</h1><p id="m">You can close this tab. Your finished videos will arrive in your TikTok inbox as drafts.</p></div>
+<script>{const q=new URLSearchParams(location.search);if(q.get('error')){document.getElementById('t').textContent='Sign-in was cancelled';document.getElementById('m').textContent=q.get('error_description')||q.get('error');}}</script>
+</body></html>
