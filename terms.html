@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shorts uploader</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--ink:light-dark(#111,#eef0f2);--mut:light-dark(#555,#a9b0b6);--band:light-dark(#d5dbe0,#22272b);--acc:#e8251a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);padding:48px 20px 32px}
+main,header>div{max-width:760px;margin:0 auto}
+main{padding:8px 20px 64px}
+h1{font:600 clamp(32px,6vw,48px)/1.05 "Inter Tight",sans-serif;margin:0 0 12px}
+h2{font:600 24px/1.2 "Inter Tight",sans-serif;margin:40px 0 8px;padding-top:8px;border-top:3px solid var(--acc);display:inline-block}
+nav{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}
+a{color:inherit}nav a{font-weight:600}
+.m{color:var(--mut);font-size:14px}
+</style></head><body>
+<header><div>
+<h1>Shorts uploader</h1>
+<p>A personal tool that uploads one creator's own short videos to that creator's own YouTube channel and TikTok account. It is not offered to other users.</p>
+<nav><a href="#privacy">Privacy policy</a><a href="#terms">Terms of service</a></nav>
+</div></header>
+<main>
+<h2 id="about">What it does</h2>
+<p>The creator makes short, original videos. Shorts uploader sends each finished video, with its title, description and tags, to the creator's YouTube channel (through the YouTube Data API) and to the creator's TikTok inbox as a draft (through the TikTok Content Posting API). On TikTok the creator reviews, edits and posts each draft themselves.</p>
+
+<h2 id="privacy">Privacy policy</h2>
+<p class="m">Last updated 18 December 2026</p>
+<p><b>Who uses it.</b> Only the channel owner signs in. The tool does not collect data from viewers or from any other person.</p>
+<p><b>What it accesses.</b> With the owner's permission, it uploads videos and sets video details on the owner's YouTube channel, and uploads draft videos to the owner's TikTok account. It reads only what it needs to do that, such as the owner's playlist names.</p>
+<p><b>What it stores.</b> The sign-in tokens Google and TikTok issue, kept in the owner's private workspace and never shared or sold. No analytics, cookies or advertising.</p>
+<p><b>Removing access.</b> The owner can revoke access at any time in their Google account security settings (myaccount.google.com/permissions) or in TikTok under Settings, Security, Apps. Stored tokens are then deleted.</p>
+<p><b>Third parties.</b> This tool uses YouTube API Services. See the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. TikTok's handling of data is covered by the <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a>.</p>
+<p><b>Contact.</b> Through the contact details on the creator's YouTube channel page.</p>
+
+<h2 id="terms">Terms of service</h2>
+<p>Shorts uploader is a private tool for its owner's own accounts and is provided as is. By using it you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and TikTok's <a href="https://www.tiktok.com/legal/terms-of-service">Terms of Service</a>. Only original content the owner has the rights to is uploaded. These terms may change; the date above shows the latest version.</p>
+</main>
+</body></html>
